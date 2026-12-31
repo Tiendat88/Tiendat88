@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 392" width="880" height="392" role="img" aria-label="Agent architecture: channels, input guard, orchestrator with research, action and workflow agents, output check, answer, all traced and evaluated">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;text-anchor:middle}.t{font-size:15px;font-weight:600;fill:#1f2328}.s{font-size:12.5px;fill:#59636e}@media (prefers-reduced-motion:reduce){circle{display:none}}</style>
+<defs><marker id="a" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L6 4L1 7" fill="none" stroke="#afb8c1" stroke-width="1.4"/></marker><marker id="b" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L6 4L1 7" fill="none" stroke="#afb8c1" stroke-width="1.4"/></marker></defs>
+<path id="w1" d="M149.0 55H178.5" fill="none" stroke="#afb8c1" stroke-width="1.5" marker-end="url(#a)"/>
+<circle r="3" fill="#0f8f80"><animateMotion dur="2.4s" begin="-0.7s" repeatCount="indefinite"><mpath href="#w1"/></animateMotion></circle>
+<path id="w2" d="M332.5 55H362.0" fill="none" stroke="#afb8c1" stroke-width="1.5" marker-end="url(#a)"/>
+<circle r="3" fill="#0f8f80"><animateMotion dur="2.4s" begin="-1.3s" repeatCount="indefinite"><mpath href="#w2"/></animateMotion></circle>
+<path id="w3" d="M516.0 55H545.5" fill="none" stroke="#afb8c1" stroke-width="1.5" marker-end="url(#a)"/>
+<circle r="3" fill="#0f8f80"><animateMotion dur="2.4s" begin="-1.9s" repeatCount="indefinite"><mpath href="#w3"/></animateMotion></circle>
+<path id="w4" d="M699.5 55H729.0" fill="none" stroke="#afb8c1" stroke-width="1.5" marker-end="url(#a)"/>
+<circle r="3" fill="#0f8f80"><animateMotion dur="2.4s" begin="-0.1s" repeatCount="indefinite"><mpath href="#w4"/></animateMotion></circle>
+<path id="w5" d="M440.0 116V138Q440.0 148 430.0 148H205Q195 148 195 158V180" fill="none" stroke="#afb8c1" stroke-width="1.5" marker-end="url(#a)" marker-start="url(#b)"/>
+<circle r="3" fill="#0f8f80"><animateMotion dur="3.6s" begin="-0.7s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#w5"/></animateMotion></circle>
+<path id="w6" d="M440.0 116V180" fill="none" stroke="#afb8c1" stroke-width="1.5" marker-end="url(#a)" marker-start="url(#b)"/>
+<circle r="3" fill="#0f8f80"><animateMotion dur="3.6s" begin="-1.3s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#w6"/></animateMotion></circle>
+<path id="w7" d="M440.0 116V138Q440.0 148 450.0 148H675Q685 148 685 158V180" fill="none" stroke="#afb8c1" stroke-width="1.5" marker-end="url(#a)" marker-start="url(#b)"/>
+<circle r="3" fill="#0f8f80"><animateMotion dur="3.6s" begin="-1.9s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#w7"/></animateMotion></circle>
+<path id="w8" d="M195 275V315" fill="none" stroke="#afb8c1" stroke-width="1.5" marker-end="url(#a)"/>
+<circle r="3" fill="#0f8f80"><animateMotion dur="2.4s" begin="-0.1s" repeatCount="indefinite"><mpath href="#w8"/></animateMotion></circle>
+<path id="w9" d="M440 275V315" fill="none" stroke="#afb8c1" stroke-width="1.5" marker-end="url(#a)"/>
+<circle r="3" fill="#0f8f80"><animateMotion dur="2.4s" begin="-0.7s" repeatCount="indefinite"><mpath href="#w9"/></animateMotion></circle>
+<path id="w10" d="M685 275V315" fill="none" stroke="#afb8c1" stroke-width="1.5" marker-end="url(#a)"/>
+<circle r="3" fill="#0f8f80"><animateMotion dur="2.4s" begin="-1.3s" repeatCount="indefinite"><mpath href="#w10"/></animateMotion></circle>
+<rect x="0.5" y="1.5" width="145" height="109" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="73.0" y="51.5" class="t">Channels</text>
+<text x="73.0" y="70.5" class="s">Telegram, Zalo, web</text>
+<rect x="184.0" y="1.5" width="145" height="109" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="256.5" y="43.0" class="t">Input guard</text>
+<text x="256.5" y="62.0" class="s">prompt injection,</text>
+<text x="256.5" y="79.0" class="s">personal data</text>
+<rect x="367.5" y="1.5" width="145" height="109" rx="10" fill="#e6f7f4" stroke="#0f8f80"/>
+<text x="440.0" y="43.0" class="t">Orchestrator</text>
+<text x="440.0" y="62.0" class="s">plans, delegates,</text>
+<text x="440.0" y="79.0" class="s">knows when to stop</text>
+<rect x="551.0" y="1.5" width="145" height="109" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="623.5" y="43.0" class="t">Output check</text>
+<text x="623.5" y="62.0" class="s">citations, numbers,</text>
+<text x="623.5" y="79.0" class="s">grounding</text>
+<rect x="734.5" y="1.5" width="145" height="109" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="807.0" y="51.5" class="t">Answer or action</text>
+<text x="807.0" y="70.5" class="s">with sources</text>
+<rect x="100.5" y="186.5" width="189" height="83" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="195.0" y="215.0" class="t">Research agent</text>
+<text x="195.0" y="234.0" class="s">RAG, hybrid search,</text>
+<text x="195.0" y="251.0" class="s">citations</text>
+<rect x="345.5" y="186.5" width="189" height="83" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="440.0" y="215.0" class="t">Action agent</text>
+<text x="440.0" y="234.0" class="s">MCP servers, APIs,</text>
+<text x="440.0" y="251.0" class="s">tool calls</text>
+<rect x="590.5" y="186.5" width="189" height="83" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="685.0" y="215.0" class="t">Workflow agent</text>
+<text x="685.0" y="234.0" class="s">n8n, Dify, Langflow,</text>
+<text x="685.0" y="251.0" class="s">schedules</text>
+<rect x="100.5" y="321.5" width="679" height="61" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="440.0" y="347.5" class="t">Traces and evaluation</text>
+<text x="440.0" y="366.5" class="s">every run is logged, scored on a test set, and the failures decide what changes next</text>
+</svg>

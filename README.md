@@ -1,61 +1,128 @@
+<div align="center">
+
 # Pham Tien Dat
 
-**AI Engineer in Hanoi, Vietnam.** I build RAG systems, LLM agents and small Vietnamese safety models, and I measure whether they work.
+**AI Agent & Application Engineer · Hanoi, Vietnam**
 
-[Hugging Face](https://huggingface.co/Tiendat88) · [LinkedIn](https://www.linkedin.com/in/tiendat88/) · [Email](mailto:phamtiendat23092002@gmail.com)
+I build AI agents that get real work done: multi-agent systems, RAG, workflow automation,<br/>and small Vietnamese models that keep them safe.
 
-## Selected work
+<a href="https://huggingface.co/Tiendat88"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-21262d?style=for-the-badge&logo=huggingface&logoColor=FFD21E" /></a> <a href="https://www.linkedin.com/in/tiendat88/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-21262d?style=for-the-badge" /></a> <a href="mailto:phamtiendat23092002@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
 
-### [rag-base](https://github.com/Tiendat88/rag-base): a RAG base you hand to your coding agent
+</div>
 
-Hybrid search on Postgres, permissions enforced in SQL, citations checked in code, MCP server. Comes with the design decisions, a catalogue of what goes wrong, and step-by-step skills, so that Claude can extend it for someone who does not code. HyDE, corrective, graph and multimodal RAG are switches, off until a measurement says otherwise.
+## Building AI agents
 
-`Python` `PostgreSQL` `pgvector` `Claude` `MCP`
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/agent-dark.svg" />
+  <img alt="Channels, input guard, orchestrator with research, action and workflow agents, output check, answer, all traced and evaluated" src="assets/agent-light.svg" width="880" />
+</picture>
+</div>
 
-### [phapluat-rag](https://github.com/Tiendat88/phapluat-rag): question answering over Vietnamese law
+<br/>
 
-242,063 statutory articles still in force, answered with a citation to the exact article and a warning when the law has been amended. Runs entirely on one Apple Silicon machine with a 35B mixture-of-experts model.
+- **Multi-agent orchestration:** one agent plans, the others each own a narrow job.
+- **Tools and MCP:** agents that act inside the apps people already use.
+- **Workflow automation:** a model only at the steps that need one.
+- **Guardrails and evaluation:** a change stays only if the test set says it helps.
 
-- Split along the legal hierarchy instead of token windows: 220 of 220 articles of the Labour Code and 426 of 426 of the Penal Code parsed.
-- Ranking by legal authority on top of the reranker moved recall@1 from 0.57 to 0.87 on 23 hand-checked questions. On a harder set of 125 questions with noisy labels it is 0.38, and the README explains why.
+## Projects
 
-`Python` `MLX` `BM25 + dense + rerank` `FastAPI`
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Vietnamese guardrail models
+### [phapluat-rag](https://github.com/Tiendat88/phapluat-rag)
 
-Small mmBERT classifiers that sit in front of or behind an LLM. Each model card states where it fails.
+**Question answering over Vietnamese law**
 
-| Model | Finds | Measured |
-| --- | --- | --- |
-| [vi-pii](https://huggingface.co/Tiendat88/vi-pii-mmbert-small) | personal data, including Vietnamese ID, tax and insurance numbers | F1 0.971 on an AI-written test set |
-| [vi&#8209;injection](https://huggingface.co/Tiendat88/vi-injection-mmbert-small) | prompt injection and jailbreaks | 115 of 120 unseen attacks caught, 10 of 167 hard benign texts wrongly flagged |
-| [vi-scam](https://huggingface.co/Tiendat88/vi-scam-mmbert-small) | scam messages and their type | F1 0.857 on real SMS, experimental |
-| [vi&#8209;grounding](https://huggingface.co/Tiendat88/vi-grounding-mmbert-base) | claims the source does not support | works on news and encyclopedic text, not yet on chatbot answers |
+242,063 articles still in force. Every answer cites the exact article and warns when the law has been amended. Runs fully on one Apple Silicon machine.
 
-Test sets for [PII](https://huggingface.co/datasets/Tiendat88/vi-pii-bench), [injection](https://huggingface.co/datasets/Tiendat88/vi-injection-bench) and [scam](https://huggingface.co/datasets/Tiendat88/vi-scam-bench) are public. They are AI-written for the most part and not yet reviewed by people.
+Recall@1 went from **0.57 to 0.87** on 23 hand-checked questions; on 125 harder ones it is 0.38.
 
-### [FetalVision](https://github.com/Tiendat88/FetalVision): out-of-distribution detection in fetal ultrasound
+`RAG` `BM25 + dense + rerank` `MLX` `FastAPI`
 
-An autoencoder with a latent classifier that recognises non-standard image planes. ROC-AUC 0.980 with a three-seed ensemble on 1,843 test images from 269 patients, with no patient shared between splits. Not a diagnostic tool.
+</td>
+<td width="50%" valign="top">
+
+### [FetalVision](https://github.com/Tiendat88/FetalVision)
+
+**Out-of-distribution detection in fetal ultrasound**
+
+An autoencoder with a latent classifier that spots non-standard image planes. No patient is shared between splits. Not a diagnostic tool.
+
+**ROC-AUC 0.980** with a three-seed ensemble on 1,843 test images. [Weights](https://huggingface.co/Tiendat88/FetalVision)
 
 `PyTorch` `Medical imaging`
 
-## How I work
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-- **Evaluation before optimisation.** I fine-tuned a [query rewriter](https://huggingface.co/Tiendat88/vi-legal-query-rewriter-lora) whose training loss fell by two thirds while recall@1 dropped by 42%. It never shipped, and the write-up is public.
-- **Code for what code can check.** Counts, citations, numbers and permissions do not belong in a prompt.
-- **Limits are part of the result.** A number without its test set and its failures is not a result.
+### [Legal query rewriter](https://huggingface.co/Tiendat88/vi-legal-query-rewriter-lora)
 
-## Tools
+**A fine-tune that failed, written up in full**
 
-| Area | What I use |
-| --- | --- |
-| **LLM and agents** | Claude, OpenAI, Qwen, MCP, tool use, prompt and eval design |
-| **Retrieval** | pgvector, BM25, cross-encoder reranking, structure-aware parsing |
-| **Training** | PyTorch, Transformers, LoRA / QLoRA, MLX |
-| **Backend** | Python, TypeScript, FastAPI, PostgreSQL, Docker |
-| **Automation** | n8n, Dify, Langflow |
+A LoRA on Qwen2.5-7B that turns everyday questions into statutory language. Recall@1 fell from 0.213 to 0.123, so it never shipped. The card explains why.
 
-B.S. in Artificial Intelligence, Thang Long University.
+`LoRA` `MLX` `Retrieval evaluation`
 
-Earlier projects: [TrafficEye](https://github.com/Tiendat88/TrafficEye) (traffic violations with YOLO), [ExamScanner](https://github.com/Tiendat88/ExamScanner) (answer sheet grading with OpenCV), [Vietnamese sentiment analysis](https://github.com/Tiendat88/vietnamese-sentiment-analysis).
+</td>
+<td width="50%" valign="top">
+
+### [TrafficEye](https://github.com/Tiendat88/TrafficEye)
+
+**Traffic violations from an overhead camera**
+
+Detects and tracks vehicles, infers the light from how traffic moves, and saves a photo of each vehicle that enters a restricted zone.
+
+`YOLOv11` `OpenCV` `Tracking`
+
+</td>
+</tr>
+</table>
+
+More: [BrainStrokeDetect](https://github.com/Tiendat88/BrainStrokeDetect) (CT classification) · [ExamScanner](https://github.com/Tiendat88/ExamScanner) (answer sheet grading) · [Vietnamese sentiment analysis](https://github.com/Tiendat88/vietnamese-sentiment-analysis)
+
+## Open models on Hugging Face
+
+Small mmBERT classifiers for Vietnamese that sit in front of or behind an LLM.
+
+| Model | What it catches | F1 | Best alternative tested | Known limit |
+| --- | --- | :---: | :---: | --- |
+| [**vi&#8209;pii**](https://huggingface.co/Tiendat88/vi-pii-mmbert-small) | 15 kinds of personal data, including Vietnamese ID, tax and insurance numbers | **0.971** | not compared | test set of 151 sentences |
+| [**vi&#8209;injection**](https://huggingface.co/Tiendat88/vi-injection-mmbert-small) | prompt injection, jailbreaks, prompt leaks | **0.933** | 0.741 | flags 6% of hard harmless text |
+| [**vi&#8209;scam**](https://huggingface.co/Tiendat88/vi-scam-mmbert-small) | scam messages, their type and warning signs | **0.982** | 0.771 | 0.857 on real SMS |
+| [**vi&#8209;grounding**](https://huggingface.co/Tiendat88/vi-grounding-mmbert-base) | claims the source does not support | **0.81** | 0.66 | flags 29% of correct chatbot answers |
+
+**How to read the scores:** the first three models are scored on AI-written test sets that people have not reviewed yet, labelled by my own rules. vi-grounding is macro-F1 on Wikipedia and news. vi-injection and vi-scam are for research use only.
+
+**Benchmarks:** [vi-pii-bench](https://huggingface.co/datasets/Tiendat88/vi-pii-bench) · [vi-injection-bench](https://huggingface.co/datasets/Tiendat88/vi-injection-bench) · [vi-scam-bench](https://huggingface.co/datasets/Tiendat88/vi-scam-bench)
+
+## Tech stack
+
+<table>
+<tr><td><b>Agents and LLMs</b></td><td>
+
+<img alt="Claude" src="https://img.shields.io/badge/Claude-21262d?style=flat-square&logo=claude&logoColor=D97757" /> <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-21262d?style=flat-square" /> <img alt="Qwen" src="https://img.shields.io/badge/Qwen-21262d?style=flat-square&logo=qwen&logoColor=8B7CF6" /> <img alt="MCP" src="https://img.shields.io/badge/MCP-21262d?style=flat-square&logo=modelcontextprotocol&logoColor=ffffff" /> <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-21262d?style=flat-square&logo=huggingface&logoColor=FFD21E" />
+
+</td></tr>
+<tr><td><b>Automation</b></td><td>
+
+<img alt="n8n" src="https://img.shields.io/badge/n8n-21262d?style=flat-square&logo=n8n&logoColor=EA4B71" /> <img alt="Dify" src="https://img.shields.io/badge/Dify-21262d?style=flat-square&logo=dify&logoColor=5B8DEF" /> <img alt="Langflow" src="https://img.shields.io/badge/Langflow-21262d?style=flat-square&logo=langflow&logoColor=ffffff" /> <img alt="Make" src="https://img.shields.io/badge/Make-21262d?style=flat-square&logo=make&logoColor=A855F7" /> <img alt="Telegram" src="https://img.shields.io/badge/Telegram-21262d?style=flat-square&logo=telegram&logoColor=26A5E4" /> <img alt="Zalo" src="https://img.shields.io/badge/Zalo-21262d?style=flat-square&logo=zalo&logoColor=4D94FF" />
+
+</td></tr>
+<tr><td><b>Training</b></td><td>
+
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-21262d?style=flat-square&logo=pytorch&logoColor=EE4C2C" /> <img alt="Transformers" src="https://img.shields.io/badge/Transformers-21262d?style=flat-square&logo=huggingface&logoColor=FFD21E" /> <img alt="LoRA / QLoRA" src="https://img.shields.io/badge/LoRA%20/%20QLoRA-21262d?style=flat-square" /> <img alt="MLX" src="https://img.shields.io/badge/MLX-21262d?style=flat-square&logo=apple&logoColor=ffffff" />
+
+</td></tr>
+<tr><td><b>Retrieval and backend</b></td><td>
+
+<img alt="Python" src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=4B8BBE" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=3178C6" /> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-21262d?style=flat-square&logo=fastapi&logoColor=009688" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-21262d?style=flat-square&logo=postgresql&logoColor=699ECA" /> <img alt="pgvector" src="https://img.shields.io/badge/pgvector-21262d?style=flat-square" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-21262d?style=flat-square&logo=docker&logoColor=2496ED" />
+
+</td></tr>
+</table>
+
+<div align="center"><sub>B.S. in Artificial Intelligence, Thang Long University</sub></div>
