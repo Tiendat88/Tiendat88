@@ -1,99 +1,36 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" /><img alt="Pham Tien Dat, AI engineer in Hanoi. I train models, build search and agents on them, and measure what comes out. The map shows 209 Vietnamese messages inside my vi-scam model, with scams, gambling ads and legitimate messages in separate groups." src="assets/hero-light.svg" width="100%" /></picture>
+
 <div align="center">
-
-# Pham Tien Dat
-
-**AI Engineer · Hanoi, Vietnam**
-
-I train models, build search and agents on top of them, and measure whether they work.<br/>Most of it is for Vietnamese.
 
 <a href="https://huggingface.co/Tiendat88"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-21262d?style=for-the-badge&logo=huggingface&logoColor=FFD21E" /></a> <a href="https://www.linkedin.com/in/tiendat88/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-21262d?style=for-the-badge" /></a> <a href="mailto:phamtiendat23092002@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
 
 </div>
 
-## What I work on
+## Work
 
-<table>
-<tr>
-<td width="25%" valign="top"><b>Language models</b><br/><br/>Fine-tuning small models for Vietnamese: classification, extraction, LoRA</td>
-<td width="25%" valign="top"><b>RAG and search</b><br/><br/>Hybrid retrieval, reranking, answers that cite their source</td>
-<td width="25%" valign="top"><b>AI agents</b><br/><br/>Multi-agent systems, MCP tools, automation with n8n, Dify and Langflow</td>
-<td width="25%" valign="top"><b>Computer vision</b><br/><br/>Medical imaging, detection and tracking in video</td>
-</tr>
-</table>
+<div align="center">
+<a href="https://github.com/Tiendat88/phapluat-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/law-dark.svg" /><img alt="phapluat-rag: question answering over 242,063 Vietnamese legal articles. Recall at 1 rises from 0.57 to 0.87 with legal ranking on 23 questions; 0.38 on 125 harder ones." src="assets/law-light.svg" width="416" /></picture></a>
+<a href="https://github.com/Tiendat88/FetalVision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fetal-dark.svg" /><img alt="FetalVision: flags 92 percent of non-standard fetal ultrasound views. ROC-AUC 0.980 on 1,843 test images. Not a diagnostic tool." src="assets/fetal-light.svg" width="416" /></picture></a>
+<a href="https://huggingface.co/Tiendat88/vi-legal-query-rewriter-lora"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rewriter-dark.svg" /><img alt="Legal query rewriter: validation loss fell from 4.57 to 1.59 while recall at 1 fell from 0.21 to 0.12, so it did not ship." src="assets/rewriter-light.svg" width="416" /></picture></a>
+<a href="#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents-dark.svg" /><img alt="AI agents: a planner hands work to a researcher, an operator and a reviewer. MCP tools, n8n, Dify and Langflow." src="assets/agents-light.svg" width="416" /></picture></a>
+</div>
 
-## Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [phapluat-rag](https://github.com/Tiendat88/phapluat-rag)
-
-**Question answering over Vietnamese law**
-
-242,063 articles still in force. Every answer cites the exact article and warns when the law has been amended. Runs fully on one Apple Silicon machine.
-
-Recall@1 went from **0.57 to 0.87** on 23 hand-checked questions; on 125 harder ones it is 0.38.
-
-`RAG` `BM25 + dense + rerank` `MLX` `FastAPI`
-
-</td>
-<td width="50%" valign="top">
-
-### [FetalVision](https://github.com/Tiendat88/FetalVision)
-
-**Out-of-distribution detection in fetal ultrasound**
-
-An autoencoder with a latent classifier that spots non-standard image planes. No patient is shared between splits. Not a diagnostic tool.
-
-**ROC-AUC 0.980** with a three-seed ensemble on 1,843 test images. [Weights](https://huggingface.co/Tiendat88/FetalVision)
-
-`PyTorch` `Medical imaging`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Legal query rewriter](https://huggingface.co/Tiendat88/vi-legal-query-rewriter-lora)
-
-**A fine-tune that failed, written up in full**
-
-A LoRA on Qwen2.5-7B that turns everyday questions into statutory language. Recall@1 fell from 0.213 to 0.123, so it never shipped. The card explains why.
-
-`LoRA` `MLX` `Retrieval evaluation`
-
-</td>
-<td width="50%" valign="top">
-
-### [TrafficEye](https://github.com/Tiendat88/TrafficEye)
-
-**Traffic violations from an overhead camera**
-
-Detects and tracks vehicles, infers the light from how traffic moves, and saves a photo of each vehicle that enters a restricted zone.
-
-`YOLOv11` `OpenCV` `Tracking`
-
-</td>
-</tr>
-</table>
-
-More: [BrainStrokeDetect](https://github.com/Tiendat88/BrainStrokeDetect) (CT classification) · [ExamScanner](https://github.com/Tiendat88/ExamScanner) (answer sheet grading) · [Vietnamese sentiment analysis](https://github.com/Tiendat88/vietnamese-sentiment-analysis)
+Also: [TrafficEye](https://github.com/Tiendat88/TrafficEye) (traffic violations with YOLO) · [BrainStrokeDetect](https://github.com/Tiendat88/BrainStrokeDetect) (CT classification) · [ExamScanner](https://github.com/Tiendat88/ExamScanner) (answer sheet grading)
 
 ## Open models on Hugging Face
 
-Small mmBERT classifiers for Vietnamese that sit in front of or behind an LLM.
+Small Vietnamese classifiers that sit in front of or behind an LLM.
 
-| Model | What it catches | F1 | Best alternative tested | Known limit |
-| --- | --- | :---: | :---: | --- |
-| [**vi&#8209;pii**](https://huggingface.co/Tiendat88/vi-pii-mmbert-small) | 15 kinds of personal data, including Vietnamese ID, tax and insurance numbers | **0.971** | not compared | test set of 151 sentences |
-| [**vi&#8209;injection**](https://huggingface.co/Tiendat88/vi-injection-mmbert-small) | prompt injection, jailbreaks, prompt leaks | **0.933** | 0.741 | flags 6% of hard harmless text |
-| [**vi&#8209;scam**](https://huggingface.co/Tiendat88/vi-scam-mmbert-small) | scam messages, their type and warning signs | **0.982** | 0.771 | 0.857 on real SMS |
-| [**vi&#8209;grounding**](https://huggingface.co/Tiendat88/vi-grounding-mmbert-base) | claims the source does not support | **0.81** | 0.66 | flags 29% of correct chatbot answers |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/models-dark.svg" /><img alt="F1 of my models against the best alternative tested: vi-pii 0.97, not compared; vi-injection 0.93 against 0.74; vi-scam 0.98 against 0.77, and 0.86 on real SMS; vi-grounding 0.81 against 0.66." src="assets/models-light.svg" width="100%" /></picture>
 
-**How to read the scores:** the first three models are scored on AI-written test sets that people have not reviewed yet, labelled by my own rules. vi-grounding is macro-F1 on Wikipedia and news. vi-injection and vi-scam are for research use only.
+| Model | Where it falls short |
+| --- | --- |
+| [**vi-pii**](https://huggingface.co/Tiendat88/vi-pii-mmbert-small) | tested on only 151 sentences ([benchmark](https://huggingface.co/datasets/Tiendat88/vi-pii-bench)) |
+| [**vi-injection**](https://huggingface.co/Tiendat88/vi-injection-mmbert-small) | flags 6% of harmless text written to be hard ([benchmark](https://huggingface.co/datasets/Tiendat88/vi-injection-bench)); research use only |
+| [**vi-scam**](https://huggingface.co/Tiendat88/vi-scam-mmbert-small) | misses 5 of 62 real scam SMS ([benchmark](https://huggingface.co/datasets/Tiendat88/vi-scam-bench)); research use only |
+| [**vi-grounding**](https://huggingface.co/Tiendat88/vi-grounding-mmbert-base) | flags 29% of correct chatbot answers |
 
-**Benchmarks:** [vi-pii-bench](https://huggingface.co/datasets/Tiendat88/vi-pii-bench) · [vi-injection-bench](https://huggingface.co/datasets/Tiendat88/vi-injection-bench) · [vi-scam-bench](https://huggingface.co/datasets/Tiendat88/vi-scam-bench)
+The scores for vi-pii, vi-injection and vi-scam come from AI-written test sets that people have not reviewed yet, except where the chart says real SMS. vi-grounding is macro-F1 on Wikipedia and news. The map at the top uses the vi-scam benchmark, drawn by [these scripts](tools).
 
 ## Tech stack
 
