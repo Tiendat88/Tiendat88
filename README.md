@@ -28,9 +28,9 @@ Small mmBERT classifiers that sit in front of or behind an LLM. Each model card 
 | Model | Finds | Measured |
 | --- | --- | --- |
 | [vi-pii](https://huggingface.co/Tiendat88/vi-pii-mmbert-small) | personal data, including Vietnamese ID, tax and insurance numbers | F1 0.971 on an AI-written test set |
-| [vi-injection](https://huggingface.co/Tiendat88/vi-injection-mmbert-small) | prompt injection and jailbreaks | 115 of 120 unseen attacks caught, 10 of 167 hard benign texts wrongly flagged |
+| [vi&#8209;injection](https://huggingface.co/Tiendat88/vi-injection-mmbert-small) | prompt injection and jailbreaks | 115 of 120 unseen attacks caught, 10 of 167 hard benign texts wrongly flagged |
 | [vi-scam](https://huggingface.co/Tiendat88/vi-scam-mmbert-small) | scam messages and their type | F1 0.857 on real SMS, experimental |
-| [vi-grounding](https://huggingface.co/Tiendat88/vi-grounding-mmbert-base) | claims the source does not support | works on news and encyclopedic text, not yet on chatbot answers |
+| [vi&#8209;grounding](https://huggingface.co/Tiendat88/vi-grounding-mmbert-base) | claims the source does not support | works on news and encyclopedic text, not yet on chatbot answers |
 
 Test sets for [PII](https://huggingface.co/datasets/Tiendat88/vi-pii-bench), [injection](https://huggingface.co/datasets/Tiendat88/vi-injection-bench) and [scam](https://huggingface.co/datasets/Tiendat88/vi-scam-bench) are public. They are AI-written for the most part and not yet reviewed by people.
 
@@ -48,7 +48,7 @@ An autoencoder with a latent classifier that recognises non-standard image plane
 
 ## Tools
 
-| | |
+| Area | What I use |
 | --- | --- |
 | **LLM and agents** | Claude, OpenAI, Qwen, MCP, tool use, prompt and eval design |
 | **Retrieval** | pgvector, BM25, cross-encoder reranking, structure-aware parsing |
