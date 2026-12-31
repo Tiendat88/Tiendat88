@@ -1,89 +1,61 @@
-<h1 align="center">Hi there, I'm Pham Tien Dat 👋</h1>
-<h3 align="center">🤖 AI Agent & Application Engineer · Hanoi, Vietnam</h3>
+# Pham Tien Dat
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFA5&center=true&vCenter=true&width=600&lines=Building+AI+Agents+that+get+work+done;LLM+%7C+RAG+%7C+Multi-Agent+Orchestration;Automation+with+N8n+%2B+Dify+%2B+Langflow" />
-</p>
+**AI Engineer in Hanoi, Vietnam.** I build RAG systems, LLM agents and small Vietnamese safety models, and I measure whether they work.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Tiendat88&style=flat-square&color=00BFA5" />
-</p>
+[Hugging Face](https://huggingface.co/Tiendat88) · [LinkedIn](https://www.linkedin.com/in/tiendat88/) · [Email](mailto:phamtiendat23092002@gmail.com)
 
----
+## Selected work
 
-### 🧠 About Me
+### [rag-base](https://github.com/Tiendat88/rag-base): a RAG base you hand to your coding agent
 
-```yaml
-role: AI Engineer
-education: B.S. Artificial Intelligence – Thang Long University
-focus:
-  - AI Agent Design & Orchestration
-  - RAG Pipelines & Knowledge Base
-  - LLM Fine-tuning (LoRA/QLoRA, SFT)
-  - End-to-end Workflow Automation
-location: Hà Nội 🇻🇳
-```
+Hybrid search on Postgres, permissions enforced in SQL, citations checked in code, MCP server. Comes with the design decisions, a catalogue of what goes wrong, and step-by-step skills, so that Claude can extend it for someone who does not code. HyDE, corrective, graph and multimodal RAG are switches, off until a measurement says otherwise.
 
----
+`Python` `PostgreSQL` `pgvector` `Claude` `MCP`
 
-### 🛠️ Tech Stack
+### [phapluat-rag](https://github.com/Tiendat88/phapluat-rag): question answering over Vietnamese law
 
-<p align="center">
-  <a href="https://antigravity.google/" title="Antigravity">
-    <img src="https://www.google.com/s2/favicons?domain=antigravity.google&sz=64" height="48" alt="Antigravity" />
-  </a>&nbsp;&nbsp;
-  <a href="https://openclaw.ai/" title="OpenClaw AI">
-    <img src="https://www.google.com/s2/favicons?domain=openclaw.ai&sz=64" height="48" alt="OpenClaw AI" />
-  </a>&nbsp;&nbsp;
-  <a href="https://www.docker.com/" title="Docker">
-    <img src="https://cdn.simpleicons.org/docker/2496ED" height="48" alt="Docker" />
-  </a>&nbsp;&nbsp;
-  <a href="https://n8n.io/" title="n8n">
-    <img src="https://cdn.simpleicons.org/n8n/EA4B71" height="48" alt="n8n" />
-  </a>&nbsp;&nbsp;
-  <a href="https://dify.ai/" title="Dify">
-    <img src="https://cdn.simpleicons.org/dify/1C64F2" height="48" alt="Dify" />
-  </a>&nbsp;&nbsp;
-  <a href="https://www.langflow.org/" title="Langflow">
-    <img src="https://cdn.simpleicons.org/langflow/000000" height="48" alt="Langflow" />
-  </a>&nbsp;&nbsp;
-  <a href="https://www.make.com/" title="Make">
-    <img src="https://cdn.simpleicons.org/make/6D00CC" height="48" alt="Make" />
-  </a>
-</p>
+242,063 statutory articles still in force, answered with a citation to the exact article and a warning when the law has been amended. Runs entirely on one Apple Silicon machine with a 35B mixture-of-experts model.
 
-<p align="center">
-  <a href="https://www.anthropic.com/claude" title="Claude">
-    <img src="https://cdn.simpleicons.org/anthropic/D97757" height="48" alt="Claude" />
-  </a>&nbsp;&nbsp;
-  <a href="https://openai.com/" title="OpenAI">
-    <img src="https://www.google.com/s2/favicons?domain=openai.com&sz=64" height="48" alt="OpenAI" />
-  </a>&nbsp;&nbsp;
-  <a href="https://huggingface.co/" title="Hugging Face">
-    <img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="48" alt="Hugging Face" />
-  </a>&nbsp;&nbsp;
-  <a href="https://cursor.com/" title="Cursor">
-    <img src="https://cdn.simpleicons.org/cursor/000000" height="48" alt="Cursor" />
-  </a>&nbsp;&nbsp;
-  <a href="https://windsurf.com/" title="Windsurf">
-    <img src="https://cdn.simpleicons.org/windsurf/00BFA5" height="48" alt="Windsurf" />
-  </a>&nbsp;&nbsp;
-  <a href="https://telegram.org/" title="Telegram">
-    <img src="https://cdn.simpleicons.org/telegram/26A5E4" height="48" alt="Telegram" />
-  </a>&nbsp;&nbsp;
-  <a href="https://zalo.me/" title="Zalo">
-    <img src="https://cdn.simpleicons.org/zalo/0068FF" height="48" alt="Zalo" />
-  </a>
-</p>
+- Split along the legal hierarchy instead of token windows: 220 of 220 articles of the Labour Code and 426 of 426 of the Penal Code parsed.
+- Ranking by legal authority on top of the reranker moved recall@1 from 0.57 to 0.87 on 23 hand-checked questions. On a harder set of 125 questions with noisy labels it is 0.38, and the README explains why.
 
----
+`Python` `MLX` `BM25 + dense + rerank` `FastAPI`
 
-### 📫 Let's Connect
+### Vietnamese guardrail models
 
-<p align="center">
-  <a href="mailto:phamtiendat23092002@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/tiendat88/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/Tiendat88"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+Small mmBERT classifiers that sit in front of or behind an LLM. Each model card states where it fails.
 
-<p align="center"><i>✨ "Building intelligent agents that get real work done." ✨</i></p>
+| Model | Finds | Measured |
+| --- | --- | --- |
+| [vi-pii](https://huggingface.co/Tiendat88/vi-pii-mmbert-small) | personal data, including Vietnamese ID, tax and insurance numbers | F1 0.971 on an AI-written test set |
+| [vi-injection](https://huggingface.co/Tiendat88/vi-injection-mmbert-small) | prompt injection and jailbreaks | 115 of 120 unseen attacks caught, 10 of 167 hard benign texts wrongly flagged |
+| [vi-scam](https://huggingface.co/Tiendat88/vi-scam-mmbert-small) | scam messages and their type | F1 0.857 on real SMS, experimental |
+| [vi-grounding](https://huggingface.co/Tiendat88/vi-grounding-mmbert-base) | claims the source does not support | works on news and encyclopedic text, not yet on chatbot answers |
+
+Test sets for [PII](https://huggingface.co/datasets/Tiendat88/vi-pii-bench), [injection](https://huggingface.co/datasets/Tiendat88/vi-injection-bench) and [scam](https://huggingface.co/datasets/Tiendat88/vi-scam-bench) are public. They are AI-written for the most part and not yet reviewed by people.
+
+### [FetalVision](https://github.com/Tiendat88/FetalVision): out-of-distribution detection in fetal ultrasound
+
+An autoencoder with a latent classifier that recognises non-standard image planes. ROC-AUC 0.980 with a three-seed ensemble on 1,843 test images from 269 patients, with no patient shared between splits. Not a diagnostic tool.
+
+`PyTorch` `Medical imaging`
+
+## How I work
+
+- **Evaluation before optimisation.** I fine-tuned a [query rewriter](https://huggingface.co/Tiendat88/vi-legal-query-rewriter-lora) whose training loss fell by two thirds while recall@1 dropped by 42%. It never shipped, and the write-up is public.
+- **Code for what code can check.** Counts, citations, numbers and permissions do not belong in a prompt.
+- **Limits are part of the result.** A number without its test set and its failures is not a result.
+
+## Tools
+
+| | |
+| --- | --- |
+| **LLM and agents** | Claude, OpenAI, Qwen, MCP, tool use, prompt and eval design |
+| **Retrieval** | pgvector, BM25, cross-encoder reranking, structure-aware parsing |
+| **Training** | PyTorch, Transformers, LoRA / QLoRA, MLX |
+| **Backend** | Python, TypeScript, FastAPI, PostgreSQL, Docker |
+| **Automation** | n8n, Dify, Langflow |
+
+B.S. in Artificial Intelligence, Thang Long University.
+
+Earlier projects: [TrafficEye](https://github.com/Tiendat88/TrafficEye) (traffic violations with YOLO), [ExamScanner](https://github.com/Tiendat88/ExamScanner) (answer sheet grading with OpenCV), [Vietnamese sentiment analysis](https://github.com/Tiendat88/vietnamese-sentiment-analysis).
