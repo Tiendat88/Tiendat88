@@ -2,29 +2,24 @@
 
 # Pham Tien Dat
 
-**AI Agent & Application Engineer · Hanoi, Vietnam**
+**AI Engineer · Hanoi, Vietnam**
 
-I build AI agents that get real work done: multi-agent systems, RAG, workflow automation,<br/>and small Vietnamese models that keep them safe.
+I train models, build search and agents on top of them, and measure whether they work.<br/>Most of it is for Vietnamese.
 
 <a href="https://huggingface.co/Tiendat88"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-21262d?style=for-the-badge&logo=huggingface&logoColor=FFD21E" /></a> <a href="https://www.linkedin.com/in/tiendat88/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-21262d?style=for-the-badge" /></a> <a href="mailto:phamtiendat23092002@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
 
 </div>
 
-## Building AI agents
+## What I work on
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/agent-dark.svg" />
-  <img alt="Channels, input guard, orchestrator with research, action and workflow agents, output check, answer, all traced and evaluated" src="assets/agent-light.svg" width="880" />
-</picture>
-</div>
-
-<br/>
-
-- **Multi-agent orchestration:** one agent plans, the others each own a narrow job.
-- **Tools and MCP:** agents that act inside the apps people already use.
-- **Workflow automation:** a model only at the steps that need one.
-- **Guardrails and evaluation:** a change stays only if the test set says it helps.
+<table>
+<tr>
+<td width="25%" valign="top"><b>Language models</b><br/><br/>Fine-tuning small models for Vietnamese: classification, extraction, LoRA</td>
+<td width="25%" valign="top"><b>RAG and search</b><br/><br/>Hybrid retrieval, reranking, answers that cite their source</td>
+<td width="25%" valign="top"><b>AI agents</b><br/><br/>Multi-agent systems, MCP tools, automation with n8n, Dify and Langflow</td>
+<td width="25%" valign="top"><b>Computer vision</b><br/><br/>Medical imaging, detection and tracking in video</td>
+</tr>
+</table>
 
 ## Projects
 
